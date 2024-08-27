@@ -19,5 +19,3 @@ The `@ManyToMany` annotation in your code defines a many-to-many relationship be
 If you have two quizzes, "Quiz 1" and "Quiz 2," and three questions, "Question 1," "Question 2," and "Question 3," you could associate "Quiz 1" with "Question 1" and "Question 2," and "Quiz 2" with "Question 2" and "Question 3." In this case, "Question 2" would be shared between both quizzes.
 
 ---
-
-Would you like to see an example of how to explicitly define the join table or other customization options?
