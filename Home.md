@@ -1,3 +1,3 @@
 Welcome to the quizapp wiki!
 
-[Understanding the `@ManyToMany` Relationship in JPA/Hibernate](https://example.com)
+[Understanding the `@ManyToMany` Relationship in JPA/Hibernate](https://github.com/sohm22/quizapp/wiki/Many%E2%80%90to%E2%80%90many-Relatationship-between-Quiz-and-Question)
